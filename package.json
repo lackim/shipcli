@@ -23,7 +23,7 @@
   "devDependencies": {
     "@changesets/cli": "^3.1.0",
     "@eslint/js": "^9.39.5",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.4.4",
     "globals": "^17.14.0",
